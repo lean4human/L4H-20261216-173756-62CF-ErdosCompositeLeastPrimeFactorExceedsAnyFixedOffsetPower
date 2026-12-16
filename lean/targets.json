@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-173756-62CF-ErdosCompositeLeastPrimeFactorExceedsAnyFixedOffsetPower",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4128b10cb0247913a438c53486b38d221ff2642a62a958a6f77c6f335176087d",
+      "source": {
+        "revision": "7a82883199ab3ff5b6247e345499e1167d34e04b",
+        "path": "README.md",
+        "sha256": "691dbef671cd2b740d59c43c55bd368c4a775f65aec0910891f2421b779d5071",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 2, printed page 74 (PDF page 4), first paragraph after the density criterion, the sentence beginning “Perhaps it is true that” after the Eggleton and Selfridge remark",
+        "prior_credit": "Paul Erdős proposed the extension to every fixed positive integer exponent in the 1979 article, immediately after discussing the square bound and related work."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer exponent $k$, is there a threshold $n_0(k)$ such that for every $n>n_0(k)$ there is a positive integer $i$ for which $n+i$ is composite and $p(n+i)>i^k$?",
+          "title": "Erdős’s Conjecture on Least Prime Factors of Composites Exceeding Any Fixed Power of the Offset",
+          "value": "Taking the exponent equal to two gives the square-bound question. A disproof would give one fixed positive exponent with arbitrarily large starting points that have no qualifying offset."
+        },
+        "zh": {
+          "statement": "对每个正整数指数 $k$，是否都存在阈值 $n_0(k)$，使得对每个 $n>n_0(k)$，都有正整数 $i$，使 $n+i$ 是合数且 $p(n+i)>i^k$？",
+          "title": "Erdős 关于合数最小素因子超过偏移量任意固定正整数次幂的猜想",
+          "value": "取指数为二便得到平方界问题。否证需要找到一个固定的正整数指数，使没有合格偏移量的起点可以任意大。"
+        }
+      }
+    }
+  }
 }
